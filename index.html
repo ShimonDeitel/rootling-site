@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rootling - Propagation Log</title>
+<meta name="description" content="Track your plant cuttings from jar to pot. Watch the roots grow.">
+<style>
+  :root {
+    --aqua: #2daea0;
+    --aqua-deep: #1f6e6a;
+    --mist: #e7f2f2;
+    --white-root: #faf9f6;
+    --moss: #5c8743;
+    --moss-bright: #6fa34c;
+    --ink: #16282a;
+    --ink-faded: rgba(22,40,42,0.6);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: var(--mist);
+    color: var(--ink);
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header {
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.1rem; }
+  .logo svg { width: 30px; height: 30px; }
+  nav a {
+    color: var(--ink);
+    text-decoration: none;
+    margin-left: 24px;
+    font-size: 0.95rem;
+    opacity: 0.75;
+  }
+  nav a:hover { opacity: 1; }
+
+  .hero {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    padding: 60px 0 80px;
+  }
+  .hero h1 {
+    font-size: 2.6rem;
+    line-height: 1.15;
+    margin: 0 0 18px;
+  }
+  .hero p.lead {
+    font-size: 1.15rem;
+    color: var(--ink-faded);
+    line-height: 1.5;
+    max-width: 480px;
+  }
+  .cta-row { margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block;
+    padding: 14px 26px;
+    border-radius: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1rem;
+  }
+  .btn-primary { background: var(--aqua); color: white; }
+  .btn-primary:hover { background: var(--aqua-deep); }
+  .btn-ghost { background: white; color: var(--ink); border: 1px solid rgba(0,0,0,0.1); }
+
+  .jar-hero {
+    display: flex;
+    justify-content: center;
+  }
+  .jar-hero svg { width: 100%; max-width: 320px; height: auto; }
+
+  section.features {
+    padding: 60px 0;
+  }
+  .features h2 { text-align: center; font-size: 1.9rem; margin-bottom: 40px; }
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .feature-card {
+    background: white;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 4px 18px rgba(31,110,106,0.08);
+  }
+  .feature-card .icon {
+    width: 46px; height: 46px;
+    border-radius: 12px;
+    background: var(--mist);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 14px;
+  }
+  .feature-card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+  .feature-card p { margin: 0; color: var(--ink-faded); font-size: 0.95rem; line-height: 1.5; }
+
+  section.growth {
+    background: white;
+    padding: 70px 0;
+  }
+  .growth .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+  .growth h2 { font-size: 1.9rem; margin-top: 0; }
+  .growth p { color: var(--ink-faded); line-height: 1.6; font-size: 1.05rem; }
+  .stage-row { display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; }
+  .stage-pill {
+    background: var(--mist);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--aqua-deep);
+  }
+
+  footer {
+    padding: 40px 0 60px;
+    text-align: center;
+    color: var(--ink-faded);
+    font-size: 0.9rem;
+  }
+  footer a { color: var(--aqua-deep); }
+
+  @media (max-width: 780px) {
+    .hero { grid-template-columns: 1fr; padding: 40px 0; }
+    .feature-grid { grid-template-columns: 1fr; }
+    .growth .wrap { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 2rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">
+      <svg viewBox="0 0 64 64"><rect x="10" y="16" width="44" height="40" rx="10" fill="none" stroke="#2daea0" stroke-width="4"/><rect x="14" y="34" width="36" height="18" rx="7" fill="#2daea0"/></svg>
+      Rootling
+    </div>
+    <nav>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Watch your cuttings take root, jar by jar.</h1>
+      <p class="lead">Rootling logs every plant cutting you propagate &mdash; water or soil &mdash; and turns the wait into something worth watching. Each jar visibly grows real root tendrils as the days pass.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#">Get Rootling</a>
+        <a class="btn btn-ghost" href="support.html">Support</a>
+      </div>
+    </div>
+    <div class="jar-hero">
+      <svg viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+        <rect x="30" y="40" width="140" height="150" rx="26" fill="none" stroke="#2daea0" stroke-width="6"/>
+        <rect x="38" y="120" width="124" height="62" rx="18" fill="#2daea0"/>
+        <path d="M100 122 C90 150 70 165 55 178" stroke="#faf9f6" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M100 122 C95 155 90 170 85 182" stroke="#faf9f6" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M100 122 C100 158 100 172 100 185" stroke="#faf9f6" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M100 122 C105 155 110 170 115 182" stroke="#faf9f6" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M100 122 C110 150 130 165 145 178" stroke="#faf9f6" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <line x1="100" y1="10" x2="100" y2="42" stroke="#5c8743" stroke-width="6"/>
+        <ellipse cx="88" cy="18" rx="16" ry="12" fill="#6fa34c"/>
+        <ellipse cx="112" cy="18" rx="16" ry="12" fill="#6fa34c"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Everything a propagation shelf needs</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2v8M8 8l4 2 4-2" stroke="#2daea0" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Water or soil, tracked either way</h3>
+        <p>Log the method for each cutting and Rootling adapts &mdash; water-change reminders for jar propagation, a simpler timeline for soil.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#2daea0" stroke-width="2"/></svg>
+        </div>
+        <h3>Roots you can actually see grow</h3>
+        <p>Every cutting gets its own jar visual. As days pass, root tendrils lengthen and branch &mdash; a real sense of progress, not just a date.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2l2.5 7H22l-6 4.5L18 21l-6-4.5L6 21l2-7.5L2 9h7.5z" stroke="#5c8743" stroke-width="1.5" fill="#6fa34c"/></svg>
+        </div>
+        <h3>A celebration when it's ready</h3>
+        <p>Mark a cutting ready to pot and get a satisfying send-off animation before it moves into your permanent collection.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="growth">
+    <div class="wrap">
+      <div>
+        <h2>Five stages, one shelf.</h2>
+        <p>Rootling stages every cutting automatically based on days since you took it &mdash; no manual updates needed. Just check in and watch it climb.</p>
+        <div class="stage-row">
+          <span class="stage-pill">Just Taken</span>
+          <span class="stage-pill">Callusing</span>
+          <span class="stage-pill">Rooting</span>
+          <span class="stage-pill">Rooted Well</span>
+          <span class="stage-pill">Ready to Pot</span>
+        </div>
+      </div>
+      <div class="jar-hero">
+        <svg viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg">
+          <rect x="10" y="20" width="80" height="120" rx="18" fill="none" stroke="#2daea0" stroke-width="4"/>
+          <rect x="16" y="90" width="68" height="44" rx="12" fill="#2daea0"/>
+          <path d="M50 92 L40 120" stroke="#faf9f6" stroke-width="3" stroke-linecap="round"/>
+          <path d="M50 92 L60 120" stroke="#faf9f6" stroke-width="3" stroke-linecap="round"/>
+
+          <rect x="110" y="10" width="80" height="130" rx="18" fill="none" stroke="#2daea0" stroke-width="4"/>
+          <rect x="116" y="70" width="68" height="64" rx="12" fill="#2daea0"/>
+          <path d="M150 72 L130 125" stroke="#faf9f6" stroke-width="3" stroke-linecap="round"/>
+          <path d="M150 72 L140 128" stroke="#faf9f6" stroke-width="3" stroke-linecap="round"/>
+          <path d="M150 72 L150 130" stroke="#faf9f6" stroke-width="3" stroke-linecap="round"/>
+          <path d="M150 72 L160 128" stroke="#faf9f6" stroke-width="3" stroke-linecap="round"/>
+          <path d="M150 72 L170 125" stroke="#faf9f6" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Rootling - Propagation Log &copy; 2026 Shimon Deitel</p>
+    <p><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="support.html">Support</a></p>
+  </footer>
+</div>
+</body>
+</html>
